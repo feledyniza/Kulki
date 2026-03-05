@@ -1,0 +1,18 @@
+
+
+Rozpoczeto gre.
+Nick gracza: iza
+
+W 1. rundzie gracz iza zdobyl 0 punktow.
+
+W 2. rundzie gracz iza zdobyl 0 punktow.
+
+W 3. rundzie gracz iza zdobyl 0 punktow.
+
+W 4. rundzie gracz iza zdobyl 0 punktow.
+
+W 5. rundzie gracz iza zdobyl 5 punktow.
+Uzytkownik iza zakonczyl gre.
+ Ilosc uzyskanych punktow: 5
+
+Zakonczono gre.
